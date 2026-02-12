@@ -1,0 +1,8 @@
+ipywidgets==7.7.1
+langchain==1.2.8
+langchain-community==0.4.1
+langchain-google-genai==4.2.0
+langchain-groq==1.1.2
+pyngrok
+python-dotenv==1.2.1
+streamlit
